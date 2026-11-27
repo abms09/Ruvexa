@@ -43,6 +43,17 @@
       "expo-secure-store"
     ],
     "scheme": "ruvexa",
-    "description": "Offline-first expense tracker"
+    "description": "Offline-first expense tracker",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "f6381f6f-c1b0-442e-8496-f5298eb567ad"
+      }
+    },
+    "owner": "abms04"
   }
 }
